@@ -64,15 +64,39 @@ figcaption { font-size: 14px; margin-top: 10px; }
 
 /* detail panel */
 .panel { margin-top: 22px; border-top: 3px solid var(--ink); padding-top: 12px; }
-.panel h2 { margin: 0; font-size: 22px; font-weight: 800; }
-.meta { font-size: 14px; color: var(--mute); margin-top: 2px; }
-.fd { display: grid; gap: 8px; margin-top: 12px; }
-.fd div { background: var(--strip); border: 1px solid var(--line); border-radius: 4px; padding: 9px 12px; font-size: 15px; }
-.fd b { display: block; font-size: 13px; }
-.fd q { display: block; font-style: italic; margin-top: 4px; color: var(--mute); }
-.rel { margin-top: 12px; display: grid; gap: 4px; font-size: 15px; }
-.rel button { border: 0; background: none; padding: 0 2px; cursor: pointer; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.small { font-size: 14px; margin-top: 10px; }
-footer { font-size: 14px; margin-top: 30px; }
+.panel h2 { margin: 0 0 10px; font-size: 22px; font-weight: 800; }
+.panel h3 { margin: 20px 0 6px; font-size: 16px; font-weight: 700; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.panel table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.panel th, .panel td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+.kv { max-width: 860px; }
+.kv th { width: 11.5em; font-weight: 700; font-size: 14px; color: var(--mute); }
+.kv code { font-size: 14px; }
+.kv .dot { width: 11px; height: 11px; margin-right: 7px; vertical-align: -1px; }
+.sum { max-width: 78ch; margin: 0; font-size: 16px; }
+.hint { font-size: 13.5px; margin: 0 0 6px; }
+.tscroll { overflow-x: auto; }
+.lt { min-width: 520px; }
+.lt thead th { font-size: 13px; font-weight: 700; color: var(--mute); border-bottom: 2px solid var(--line); }
+.lt td:first-child { width: 13em; }
+.lt td:nth-child(2) { width: 9em; white-space: nowrap; }
+.go { border: 0; background: none; padding: 0; cursor: pointer; font: 600 14px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; text-decoration: underline; text-underline-offset: 3px; text-align: left; overflow-wrap: anywhere; }
+.go:hover { color: var(--accent); }
+.tag { font-weight: 700; font-size: 13.5px; margin-right: 4px; white-space: nowrap; }
+.tag .sw { width: 22px; margin-right: 6px; vertical-align: middle; }
+.src { margin-top: 18px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14px; color: var(--mute); }
+.src .lbl { font-weight: 700; color: var(--ink); margin-right: 4px; }
+.src a { color: inherit; text-underline-offset: 3px; }
+.src a:hover { color: var(--accent); }
+
+@media (max-width: 640px) {
+  .kv th { width: 7.5em; }
+  .lt { min-width: 0; }
+  .lt thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lt tr { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .lt td { border: 0; padding: 2px 0; width: auto !important; }
+  .lt td:nth-child(2) { color: var(--mute); }
+  .lt td:nth-child(3) { grid-column: 1 / -1; }
+}
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

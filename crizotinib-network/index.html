@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Crizotinib Network</title>
-<meta name="claude:search" content="An interactive timeline network of the documents behind one drug's research history: each circle is a paper, trial record or FDA document placed by date and clinical use, and lines show how newer documents build on, extend, confirm, update or challenge older ones. Click a circle to read the findings pulled from it; filter by stage or link type, or search by name. Also called a citation map, evidence timeline or knowledge graph viewer.">
+<meta name="claude:search" content="An interactive timeline network of the documents behind one drug's research history: each circle is a paper, patent, trial record or FDA document placed by date and clinical use, and lines show how newer documents build on, extend, confirm, update or challenge older ones. Click a circle to read its details, summary findings and linked documents; filter by stage or link type, or search by name. Also called a citation map, evidence timeline or knowledge graph viewer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -20,7 +20,7 @@
   <div class="tools">
     <label for="q">Find a document</label>
     <div class="search">
-      <input id="q" type="search" placeholder="ID or name, e.g. D06 or Kwak" autocomplete="off">
+      <input id="q" type="search" placeholder="Number, ID or name, e.g. 09, Kwak or pmid-20979469" autocomplete="off">
       <div id="hits" class="hits" role="listbox" aria-label="Matching documents"></div>
     </div>
     <button id="reset" type="button">Show everything</button>
@@ -32,12 +32,11 @@
       <div><span class="lh">Stage</span><span id="stageKey" class="keys"></span></div>
       <div><span class="lh">Link</span><span id="linkKey" class="keys"></span></div>
     </div>
-    <figcaption class="mute">Click a circle (or tab to it and press Enter) to see its findings. Left and right arrow keys step through documents by date. Click a legend item to hide or show it.</figcaption>
+    <figcaption class="mute">Click a circle (or tab to it and press Enter) to see the document's details, findings and links. Left and right arrow keys step through documents by date. Click a legend item to hide or show it.</figcaption>
   </figure>
 
   <section id="panel" class="panel" aria-live="polite"></section>
 
-  <footer class="mute">Documents, findings and links: <code>data/data.js</code> (rebuilt from the spreadsheet with <code>tools/xlsx_to_data.py</code>). Colours, lanes and layout tweaks: <code>data/config.js</code>.</footer>
 </div></main>
 
 <script src="data/config.js"></script>

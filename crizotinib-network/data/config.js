@@ -1,13 +1,14 @@
 /*
- * Display settings for the network. Edit freely; data.js holds the documents,
- * findings and links (regenerate it from the spreadsheet with tools/xlsx_to_data.py).
+ * Display settings for the network. Edit freely; data.js holds the documents and links.
  */
 window.NETWORK_CONFIG = {
   title: "Crizotinib Network",
   subtitle: "",  // optional line under the title; leave empty for none
 
   // Lanes, top to bottom. Any "use" in the data that is missing here is added at the bottom.
+  // A document's lane is its "lane" field if it has one (patents), otherwise its "use".
   lanes: [
+    "Patents",
     "Molecule (all uses)",
     "MET exon 14 lung cancer",
     "ALK+ lymphoma or IMT",
@@ -35,16 +36,35 @@ window.NETWORK_CONFIG = {
   ],
 
   // Optional hand tweaks. Everything is laid out automatically; use these only to untangle a crowded spot.
+  //   laneGap: vertical space between lanes, in pixels.
   //   nudge: move a document up (negative) or down (positive) from its lane, in pixels.
-  //   bend:  curve a link "FROM>TO" up (negative) or down (positive), in pixels.
+  //   bend:  curve a link "FROM>TO" sideways, in pixels: positive bows it down (or right), negative up (or left).
   layout: {
-    nudge: { D10: -22, D11: 20 },
+    laneGap: 90,
+    nudge: {
+      "pmid-17483355": -14, "nct-00585195": 14,
+      "pat-us7825137b2": -15, "pat-us7858643b2": 15,
+      "fda-202570s000-sumr": 28, "fda-202570s000-approv": -28, "pmid-22157552": -56,
+      "pmid-23724913": 0, "fda-202570s006-ltr": -28, "pmid-25170012": -28, "pmid-25470694": 0
+    },
     bend: {
-      "D06>D02": -55, "D07>D06": -22, "D07>D05": 40, "D08>D07": -30, "D09>D06": 45,
-      "D12>D09": 32, "D13>D11": -28, "D14>D01": -150, "D15>D03": -38, "D16>D15": -22
+      "pmid-20979469>nct-00585195": -40,
+      "pmid-22215748>nct-00585195": 70,
+      "pmid-22157552>pmid-20979469": -20,
+      "pmid-22989574>pmid-20979469": 0,
+      "pmid-25264305>pmid-20979469": -40,
+      "fda-202570s000-sumr>nct-00932451": 30,
+      "pmid-23724913>fda-202570s000-sumr": 30,
+      "pmid-25170012>fda-202570s000-sumr": 50,
+      "fda-202570s030-ltr>pmid-18089725": -62,
+      "pmid-28787259>nct-00939770": -40,
+      "pmid-28787259>pmid-20979472": -28,
+      "fda-202570s033-lbl>pmid-28787259": -34,
+      "fda-202570s030-ltr>pmid-28787259": -22,
+      "fda-202570s033-lbl>fda-202570s030-ltr": -18
     }
   },
 
-  // Document selected when the page opens (or use a link ending in #D06).
-  startWith: "D06"
+  // Document selected when the page opens (or use a link ending in #pmid-20979469 or #09).
+  startWith: "pmid-20979469"
 };

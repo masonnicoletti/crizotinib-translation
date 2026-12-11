@@ -1,12 +1,12 @@
 # Publishes only the network-demo folder to GitHub Pages.
 
-name: Deploy network-demo to GitHub Pages
+name: Deploy crizotinib-network to GitHub Pages
 
 on:
   push:
     branches: [main]
     paths:
-      - "network-demo/**"
+      - "crizotinib-network/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 

@@ -6,7 +6,7 @@ This repository traces the translation of crizotinib (PF-02341066, Xalkori) from
 
 ### Crizotinib Network
 
-Explore this interactive timeline of the documents behind crizotinib (PF-02341066, Xalkori).
+Explore this interactive timeline of the documents behind crizotinib.
 
 [![Crizotinib Network](https://img.shields.io/badge/Crizotinib_Network-0d7680?style=for-the-badge&logo=githubpages&logoColor=white)](https://masonnicoletti.github.io/crizotinib-translation/)
 
