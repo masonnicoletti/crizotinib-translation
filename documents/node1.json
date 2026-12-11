@@ -1,0 +1,200 @@
+{
+  "node_id": "pmid-17483355",
+  "node_type": "document",
+  "document": {
+    "title": "An orally available small-molecule inhibitor of c-Met, PF-2341066, exhibits cytoreductive antitumor efficacy through antiproliferative and antiangiogenic mechanisms",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17483355/",
+    "pmid": "17483355",
+    "doc_type": "Research Paper",
+    "stage": null,
+    "journal_or_institution": "American Association for Cancer Research",
+    "dates": {
+      "received": "2006-12-04",
+      "accepted": "2007-02-15",
+      "published": "2007-05-04"
+    }
+  },
+  "innovation": {
+    "name": "PF-2341066",
+    "description": "Small-Molecule Inhibitor of c-Met",
+    "aliases": ["crizotinib", "PF-02341066", "Xalkori"]
+  },
+  "authors": [
+    { "name": "Helen Y Zou", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zou+HY&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Qiuhua Li", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Li+Q&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Joseph H Lee", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lee+JH&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Maria E Arango", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Arango+ME&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Scott R McDonnell", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=McDonnell+SR&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Shinji Yamazaki", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Yamazaki+S&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Tatiana B Koudriakova", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Koudriakova+TB&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Gordon Alton", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Alton+G&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Jingrong J Cui", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cui+JJ&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Pei-Pei Kung", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kung+PP&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Mitchell D Nambu", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nambu+MD&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Gerrit Los", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Los+G&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Steven L Bender", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Bender+SL&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "Barbara Mroczkowski", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mroczkowski+B&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] },
+    { "name": "James G Christensen", "pubmed_author_url": "https://pubmed.ncbi.nlm.nih.gov/?term=Christensen+JG&cauthor_id=17483355", "institution": null, "citations": null, "industry_connections": [] }
+  ],
+  "key_players": [
+    {
+      "name": "Pfizer",
+      "sector": "Private industry",
+      "role": "Synthesized target compound",
+      "people": [],
+      "evidence": [
+        "synthesized at Pfizer",
+        "PF-2341066 was evaluated in >120 biochemical kinase assays done at Upstate, Inc., or Pfizer"
+      ]
+    },
+    {
+      "name": "American Type Culture Collection",
+      "sector": "Nonprofit",
+      "role": "Supplied cell lines",
+      "people": [],
+      "evidence": [
+        "cells were acquired from the American Type Culture Collection"
+      ]
+    },
+    {
+      "name": "University Torino Medical School, Candiolo, Italy",
+      "sector": "Institution",
+      "role": "Donated research materials",
+      "people": ["Dr. Paolo Comoglio", "Dr. Mariaflavia DiRenzo"],
+      "evidence": [
+        "donated by Dr. Paolo Comoglio or Dr. Mariaflavia DiRenzo (both from the University Torino Medical School, Candiolo, Italy)"
+      ]
+    },
+    {
+      "name": "Life Technologies, Inc",
+      "sector": "Private industry",
+      "role": "Supplied cell culture reagents",
+      "people": [],
+      "evidence": [
+        "cell culture reagents were obtained from Life Technologies, Inc."
+      ]
+    },
+    {
+      "name": "Zymed/Invitrogen",
+      "sector": "Private industry",
+      "role": "Supplied anti-total human c-Met antibody",
+      "people": [],
+      "evidence": [
+        "Anti–total human c-Met was acquired from Zymed/Invitrogen."
+      ]
+    },
+    {
+      "name": "Santa Cruz Biotechnology",
+      "sector": "Private industry",
+      "role": "Supplied anti-CD31 and anti-phospho-tyrosine antibodies",
+      "people": [],
+      "evidence": [
+        "Anti-CD31 and anti–phospho-tyrosine (PY-20) were acquired from Santa Cruz Biotechnology."
+      ]
+    },
+    {
+      "name": "Cell Signaling Technologies",
+      "sector": "Private industry",
+      "role": "Supplied signaling-pathway antibodies",
+      "people": [],
+      "evidence": [
+        "Anti–phospho–c-Met; anti–total and phospho-Gab1; anti–total and phospho-Akt; anti–total and phospho-ERK1 and 2; and STAT5 were acquired from Cell Signaling Technologies."
+      ]
+    },
+    {
+      "name": "R&D Systems",
+      "sector": "Private industry",
+      "role": "Supplied anti-mouse c-Met antibody and growth factors",
+      "people": [],
+      "evidence": [
+        "Anti-mouse c-Met was acquired from R&D Systems.",
+        "Growth factors used in cell assays were each acquired from R&D Systems."
+      ]
+    },
+    {
+      "name": "Upstate, Inc.",
+      "sector": "Private industry",
+      "role": "Ran biochemical kinase assays",
+      "people": [],
+      "evidence": [
+        "PF-2341066 was evaluated in >120 biochemical kinase assays done at Upstate, Inc., or Pfizer"
+      ]
+    }
+  ],
+  "biology": {
+    "statements": [
+      "These results indicated that the antitumor activity of PF-2341066 may be mediated by direct effects on tumor cell growth or survival as well as antiangiogenic mechanisms."
+    ],
+    "indications": ["NSCLC"],
+    "study_models": ["In-vivo mouse studies"]
+  },
+  "statistics": [
+    {
+      "text": "The antitumor efficacy of PF-2341066 was dose dependent and showed a strong correlation to inhibition of c-Met phosphorylation in vivo",
+      "values": []
+    },
+    {
+      "text": "Significant differences between the treated versus the control groups (P ≤ 0.001) were determined using one-way ANOVA.",
+      "values": [
+        { "measure": "P value, treated vs. control groups", "comparator": "<=", "value": 0.001, "unit": null, "context": "one-way ANOVA" }
+      ]
+    },
+    {
+      "text": "PF-2341066 was shown to be a potent ATP-competitive inhibitor of recombinant, human c-Met kinase activity with a mean Ki of 4 nmol/L",
+      "values": [
+        { "measure": "Mean Ki, recombinant human c-Met kinase", "comparator": "=", "value": 4, "unit": "nmol/L", "context": "ATP-competitive inhibition" }
+      ]
+    },
+    {
+      "text": "PF-2341066 also showed near-complete inhibition of the growth of established tumors at 50 mg/kg/day in the U87MG glioblastoma or PC-3 prostate carcinoma xenograft models, with 97% or 84% inhibition on the final study day",
+      "values": [
+        { "measure": "Tumor growth inhibition", "comparator": "=", "value": 97, "unit": "%", "context": "U87MG glioblastoma xenograft; 50 mg/kg/day; final study day" },
+        { "measure": "Tumor growth inhibition", "comparator": "=", "value": 84, "unit": "%", "context": "PC-3 prostate carcinoma xenograft; 50 mg/kg/day; final study day" }
+      ]
+    },
+    {
+      "text": "In addition, the strong correlation of inhibition of c-Met and c-Met–dependent phenotypes by PF-2341066 indicates that c-Met phosphorylation should function as a useful pharmacodynamic biomarker of inhibition of c-Met–mediated function in tumors. To this effect, studies relating pharmacodynamics to efficacy indicated that near-complete inhibition of c-Met phosphorylation (>90% inhibition) for the duration of the administration schedule is necessary to maximize antitumor efficacy of PF-2341066.",
+      "values": [
+        { "measure": "c-Met phosphorylation inhibition needed to maximize antitumor efficacy", "comparator": ">", "value": 90, "unit": "%", "context": "sustained for the duration of the administration schedule" }
+      ]
+    }
+  ],
+  "logistics": {
+    "monetization": [],
+    "funding": []
+  },
+  "references": {
+    "count": 41,
+    "adjacent_studies": {
+      "text": "Recent examples include Gleevec® in gastrointestinal stromal tumors with mutant c-Kit or chronic myelogenous leukemia with BCR-Abl gene translocations, Tarceva® in non-small cell lung cancer with mutant EGFR, Herceptin® in breast cancers with amplified HER-2/neu, and SU11248 targeting the VHL-dependent VEGF pathway in renal cell carcinoma.",
+      "examples": [
+        { "innovation": "Gleevec", "indication": "gastrointestinal stromal tumors", "target": "mutant c-Kit" },
+        { "innovation": "Gleevec", "indication": "chronic myelogenous leukemia", "target": "BCR-Abl gene translocation" },
+        { "innovation": "Tarceva", "indication": "non-small cell lung cancer", "target": "mutant EGFR" },
+        { "innovation": "Herceptin", "indication": "breast cancer", "target": "amplified HER-2/neu" },
+        { "innovation": "SU11248", "indication": "renal cell carcinoma", "target": "VHL-dependent VEGF pathway" }
+      ]
+    }
+  },
+  "variables": {
+    "ethics": [],
+    "population": [],
+    "geography": [],
+    "side_effects": [],
+    "ses_barriers": []
+  },
+  "promise_level": [
+    "Collectively, these results show the therapeutic potential of targeting c-Met with selective small-molecule inhibitors for the treatment of human cancers.",
+    "These data indicate that PF-2341066 activity is dependent on the location of the mutation in the active site, which has unique implications in molecular modeling of c-Met inhibitory activity.",
+    "These collective phenotypic data indicate that potential anticancer effects of PF-2341066 may range from (a) direct effects on tumor cell growth and survival to (b) antimetastatic properties through inhibition of tumor cell migration and invasion and may include (c) potential anitangiogenic activity mediated through direct effects on the ability of endothelial cells to form functional vasculature."
+  ],
+  "future_direction": [
+    "These data indicate that maintaining a sufficient degree of c-Met inhibition in patients will be critical in maximizing the therapeutic potential of this agent, and that a strategy to measure c-Met phosphorylation in patient tumor biopsies or surrogate tissue is warranted.",
+    "The diverse role of c-Met in different tumor types as a regulator of tumor growth, survival, or metastasis will be a critical issue in the clinical development of c-Met inhibitors, monitoring of patient response, and design of clinical studies."
+  ],
+  "paper_distribution": {
+    "target_biology": null,
+    "results": null,
+    "discussion": null
+  }
+}
