@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crizotinib Network</title>
+<meta name="claude:search" content="An interactive timeline network of the documents behind one drug's research history: each circle is a paper, trial record or FDA document placed by date and clinical use, and lines show how newer documents build on, extend, confirm, update or challenge older ones. Click a circle to read the findings pulled from it; filter by stage or link type, or search by name. Also called a citation map, evidence timeline or knowledge graph viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="band"><div class="wrap">
+  <header>
+    <h1 id="title">Document network</h1>
+    <p id="subtitle" class="mute"></p>
+    <p id="counts" class="counts"></p>
+  </header>
+
+  <div class="tools">
+    <label for="q">Find a document</label>
+    <div class="search">
+      <input id="q" type="search" placeholder="ID or name, e.g. D06 or Kwak" autocomplete="off">
+      <div id="hits" class="hits" role="listbox" aria-label="Matching documents"></div>
+    </div>
+    <button id="reset" type="button">Show everything</button>
+  </div>
+
+  <figure class="plate">
+    <div class="scroll"><svg id="net" role="group" aria-label="Timeline network of documents"></svg></div>
+    <div class="legend">
+      <div><span class="lh">Stage</span><span id="stageKey" class="keys"></span></div>
+      <div><span class="lh">Link</span><span id="linkKey" class="keys"></span></div>
+    </div>
+    <figcaption class="mute">Click a circle (or tab to it and press Enter) to see its findings. Left and right arrow keys step through documents by date. Click a legend item to hide or show it.</figcaption>
+  </figure>
+
+  <section id="panel" class="panel" aria-live="polite"></section>
+
+  <footer class="mute">Documents, findings and links: <code>data/data.js</code> (rebuilt from the spreadsheet with <code>tools/xlsx_to_data.py</code>). Colours, lanes and layout tweaks: <code>data/config.js</code>.</footer>
+</div></main>
+
+<script src="data/config.js"></script>
+<script src="data/data.js"></script>
+<script src="js/network.js"></script>
+</body>
+</html>
