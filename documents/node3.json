@@ -1,0 +1,176 @@
+{
+  "node_id": "nct-00939770",
+  "node_type": "document",
+  "document": {
+    "title": "A Phase 1/2 Study of Crizotinib (PF-02341066), an Oral Small Molecule Inhibitor of Anaplastic Lymphoma Kinase (ALK) and C-Met, in Children With Relapsed/Refractory Solid Tumors and Anaplastic Large Cell Lymphoma",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/70/NCT00939770/Prot_SAP_ICF_001.pdf",
+    "pmid": null,
+    "nct_id": "NCT00939770",
+    "protocol_id": "COG ADVL0912",
+    "doc_type": "Clinical Trials",
+    "stage": "Phase 1/2",
+    "journal_or_institution": "Children's Oncology Group",
+    "dates": {
+      "activated": "2009-09-21",
+      "closed": "2015-10-23",
+      "version": "2017-07-27"
+    }
+  },
+  "innovation": {
+    "name": "PF-02341066",
+    "description": "Oral small molecule inhibitor of anaplastic lymphoma kinase (ALK) and c-Met",
+    "aliases": ["crizotinib", "PF-2341066", "Xalkori"]
+  },
+  "authors": [],
+  "key_players": [
+    {
+      "name": "Dana-Farber Cancer Institute",
+      "sector": "Institution",
+      "role": "Participating site",
+      "people": [],
+      "evidence": []
+    },
+    {
+      "name": "Nationwide Children's Hospital",
+      "sector": "Institution",
+      "role": "Participating site",
+      "people": [],
+      "evidence": []
+    },
+    {
+      "name": "Children's Hospital Colorado",
+      "sector": "Institution",
+      "role": "Participating site",
+      "people": [],
+      "evidence": []
+    },
+    {
+      "name": "UT Southwestern/Simmons Cancer Center-Dallas",
+      "sector": "Institution",
+      "role": "Participating site",
+      "people": [],
+      "evidence": []
+    },
+    {
+      "name": "Vanderbilt University/Ingram Cancer Center",
+      "sector": "Institution",
+      "role": "Participating site",
+      "people": [],
+      "evidence": []
+    },
+    {
+      "name": "Children's Oncology Group",
+      "sector": "Nonprofit",
+      "role": "Trial sponsor and coordinating group",
+      "people": [],
+      "evidence": []
+    },
+    {
+      "name": "Pfizer",
+      "sector": "Private industry",
+      "role": "Developed and supplied the study agent, including an oral solution formulation",
+      "people": [],
+      "evidence": [
+        "Pfizer has developed PF-02341066, as an oral solution, for patients who are unable to swallow capsules."
+      ]
+    }
+  ],
+  "biology": {
+    "statements": [
+      "An oral small molecule inhibitor of anaplastic lymphoma kinase (ALK) and c-Met, in children with relapsed/refractory solid tumors and anaplastic large cell lymphoma",
+      "ALK was also recently identified as a molecular target in neuroblastoma by a screen of human cancer cell lines with pharmacologic antagonists of the ALK kinase domain.",
+      "Animal Toxicology: The primary PF-02341066 toxicities in nonclinical studies were observed in the gastrointestinal tract (rat, dog, monkey), hematopoietic system (rat, dog, monkey), kidneys (rat), reproductive organs (rat), and actively growing long bones (rat)."
+    ],
+    "indications": [
+      "Relapsed/refractory solid tumors",
+      "Anaplastic large cell lymphoma",
+      "CNS tumors",
+      "Neuroblastoma"
+    ],
+    "study_models": ["Pediatric clinical trial", "Nonclinical animal toxicology (rat, dog, monkey)"]
+  },
+  "statistics": [
+    {
+      "text": "PF-02341066 also demonstrated near complete tumor growth inhibition in both the U87MG glioblastoma (97% growth inhibition) and PC-3 prostate carcinoma models (87% growth inhibition) at 50 mg/kg/day",
+      "values": [
+        { "measure": "Tumor growth inhibition", "comparator": "=", "value": 97, "unit": "%", "context": "U87MG glioblastoma xenograft; 50 mg/kg/day" },
+        { "measure": "Tumor growth inhibition", "comparator": "=", "value": 87, "unit": "%", "context": "PC-3 prostate carcinoma xenograft; 50 mg/kg/day" }
+      ]
+    }
+  ],
+  "logistics": {
+    "monetization": [],
+    "funding": [],
+    "irb_approval": [
+      {
+        "requirement": "Patient Registration",
+        "text": "Prior to enrollment on study, all patients must have been registered via the RDE system into the COG Cancer Registry (Diagnosis/Registry)."
+      },
+      {
+        "requirement": "Eligibility Checklist",
+        "text": "Before the patient can be enrolled, the responsible institutional investigator must sign and date the completed eligibility checklist."
+      },
+      {
+        "requirement": "Institutional Pathology Report",
+        "text": "Immediately following enrollment, the institutional pathology report for the diagnosis under which the patient is being enrolled must be faxed, with the corresponding shuttle sheet, to the Operations Center"
+      }
+    ],
+    "protocol_sections": [
+      {
+        "section": "Patient Eligibility",
+        "text": null
+      },
+      {
+        "section": "Duration",
+        "text": "28 Days"
+      },
+      {
+        "section": "Dosage",
+        "text": "Drug doses should be adjusted based on the BSA determined based on height and weight obtained within one week prior to the beginning of each cycle."
+      },
+      {
+        "section": "DOSE MODIFICATIONS FOR ADVERSE EVENTS",
+        "text": null
+      },
+      {
+        "section": "STATISTICAL AND ETHICAL CONSIDERATIONS",
+        "text": null
+      },
+      {
+        "section": "EVALUATION CRITERIA",
+        "text": null
+      }
+    ]
+  },
+  "references": {
+    "count": 24,
+    "adjacent_studies": {
+      "text": null,
+      "examples": []
+    }
+  },
+  "variables": {
+    "ethics": [],
+    "population": [],
+    "geography": [],
+    "side_effects": [],
+    "ses_barriers": [],
+    "data_availability": []
+  },
+  "negative_indicators": {
+    "side_effects": [],
+    "uncertainty": []
+  },
+  "promise_level": [
+    "The c-Met RTK is frequently altered or dysregulated in advanced cancers and has been implicated in tumor progression,1 and therefore represents an attractive novel therapeutic target",
+    "These data, coupled with preclinical in vitro data in high-risk neuroblastoma, provide a compelling rationale for investigating PF-02341066 in pediatric solid tumors, including CNS tumors, neuroblastoma and ALCL."
+  ],
+  "future_direction": [
+    "Overview of Proposed Pediatric Study"
+  ],
+  "paper_distribution": {
+    "target_biology": null,
+    "results": null,
+    "discussion": null
+  }
+}
