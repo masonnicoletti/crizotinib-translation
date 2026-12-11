@@ -57,7 +57,3 @@ Every node is a single JSON object sharing the same top-level keys, so that fiel
 | `paper_distribution` | Target biology, results, discussion |
 
 Quantitative claims appear twice: once as the verbatim sentence in `text`, and once decomposed into a `values` array with `measure`, `comparator`, `value`, `unit`, and `context`. This keeps the extraction auditable against the source while allowing figures to be compared across nodes.
-
-## Status
-
-Five of the ten documents currently have node files. `negative_indicators` is absent from `node1.json`, which was extracted before that section was added to the schema.
