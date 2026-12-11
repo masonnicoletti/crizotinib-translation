@@ -8,6 +8,8 @@ This repository traces the translation of crizotinib (PF-02341066, Xalkori) from
 
 Explore this interactive timeline of the documents behind crizotinib.
 
+[![Crizotinib Network](https://img.shields.io/badge/Open-Crizotinib%20Network-0d7680?style=for-the-badge)](https://USERNAME.github.io/REPOSITORY/)
+
 <a href="https://USERNAME.github.io/REPOSITORY/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="crizotinib-network/img/network-dark.svg">
@@ -15,11 +17,12 @@ Explore this interactive timeline of the documents behind crizotinib.
   </picture>
 </a>
 
-[![Crizotinib Network](https://img.shields.io/badge/Open-Crizotinib%20Network-0d7680?style=for-the-badge)](https://USERNAME.github.io/REPOSITORY/)
-
 ---
 
 ## Timeline
+
+[![Open the Crizotinib Timeline](https://img.shields.io/badge/Open-Crizotinib%20Timeline-0d7680?style=for-the-badge)](https://USERNAME.github.io/REPOSITORY/crizotinib-timeline.html)
+ 
 
 <a href="https://USERNAME.github.io/REPOSITORY/crizotinib-timeline.html">
   <picture>
@@ -27,8 +30,6 @@ Explore this interactive timeline of the documents behind crizotinib.
     <img src="crizotinib-timeline/img/timeline-light.svg" width="100%" alt="Crizotinib translation timeline, 2003 to 2026: 25 numbered milestones in lanes for patents, the molecule, ALK+ lung cancer, ROS1+ lung cancer, ALK+ lymphoma and IMT, and MET exon 14 lung cancer">
   </picture>
 </a>
- 
-[![Open the Crizotinib Timeline](https://img.shields.io/badge/Open-Crizotinib%20Timeline-0d7680?style=for-the-badge)](https://USERNAME.github.io/REPOSITORY/crizotinib-timeline.html)
  
 | Date | Milestone | Description | Node |
 |---|---|---|---|
