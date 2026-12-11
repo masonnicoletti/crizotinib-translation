@@ -1,14 +1,17 @@
-# Publishes only the crizotinib-network folder to GitHub Pages.
+# Publishes the crizotinib-network and crizotinib-timeline folders together to GitHub Pages:
+#   https://<user>.github.io/<repo>/                          → network (crizotinib-network/index.html)
+#   https://<user>.github.io/<repo>/crizotinib-timeline.html  → timeline
 
-name: Deploy crizotinib-network to GitHub Pages
+name: Deploy crizotinib pages to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main]            # change if your default branch has another name
     paths:
       - "crizotinib-network/**"
+      - "crizotinib-timeline/**"
       - ".github/workflows/pages.yml"
-  workflow_dispatch:
+  workflow_dispatch:            # adds a "Run workflow" button on the Actions tab
 
 permissions:
   contents: read
@@ -32,10 +35,16 @@ jobs:
       - name: Set up Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload the crizotinib-network folder
+      - name: Put both folders into one site
+        run: |
+          mkdir -p _site
+          cp -r crizotinib-network/. _site/
+          cp crizotinib-timeline/crizotinib-timeline.html _site/
+
+      - name: Upload the site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: crizotinib-network
+          path: _site
 
       - name: Deploy
         id: deployment

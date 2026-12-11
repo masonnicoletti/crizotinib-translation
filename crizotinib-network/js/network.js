@@ -159,7 +159,7 @@
       const out = l.from === d.id, other = byId[out ? l.to : l.from];
       return { other, type: l.type, verb: out ? l.type : (PASSIVE[l.type] || `${l.type} (from)`), why: l.why };
     }).sort((a, b) => a.other.date.localeCompare(b.other.date));
-    const relTable = rel.length ? `<table class="lt"><thead><tr><th scope="col">Document ID</th><th scope="col">Author year</th><th scope="col">Description of link</th></tr></thead><tbody>${rel.map((r) =>
+    const relTable = rel.length ? `<table class="lt"><thead><tr><th scope="col">Document</th><th scope="col">Source</th><th scope="col">Connection</th></tr></thead><tbody>${rel.map((r) =>
       `<tr><td><button type="button" class="go" data-go="${esc(r.other.id)}" aria-label="Open ${esc(r.other.name)}">${esc(r.other.id)}</button></td><td>${esc(r.other.author || r.other.name)}</td><td><span class="tag">${swatch(r.type)}${esc(r.verb)}</span> ${esc(r.why || "")}</td></tr>`).join("")}</tbody></table>`
       : `<p class="mute">No linked documents yet.</p>`;
 
@@ -174,7 +174,6 @@
       <h3>Summary findings</h3>
       <p class="sum">${esc(d.summary || "No summary recorded yet.")}</p>
       <h3>Linked documents</h3>
-      <p class="hint mute">Read each row as: this document, then the link, then the listed document.</p>
       <div class="tscroll">${relTable}</div>
       ${src ? `<footer class="src"><span class="lbl">Source</span> ${src}</footer>` : ""}`;
   }

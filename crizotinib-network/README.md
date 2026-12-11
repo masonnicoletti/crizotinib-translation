@@ -7,7 +7,7 @@ An interactive timeline of the 29 documents behind crizotinib (PF-02341066, Xalk
 - **Click a circle** to open the document's details:
   - a table of metadata (ID, title, date, type, stage, clinical use, trial and timeline milestone)
   - a summary of its findings in 1–4 sentences
-  - a table of every linked document
+  - a table of every linked document (Document, Source, Connection)
   - its sources (PMID, DOI, PMCID, trial registry, patent or FDA page)
 
 The circle numbers (01–29) and IDs match the node files `01_pmid-17483355.json` … `29_fda-217581s000-clinpharmr.json`.
@@ -51,7 +51,7 @@ window.NETWORK_DATA = {
     n: "09",                       // order number shown in the circle
     id: "pmid-20979469",           // node_id (file name without the order number)
     name: "Kwak 2010, NEJM",       // short name for the panel heading and search
-    author: "Kwak 2010",           // "Author year" column in linked-document tables
+    author: "Kwak 2010",           // author or institution and year, shown in the "Source" column of linked-document tables
     title: "Anaplastic Lymphoma Kinase Inhibition in Non–Small-Cell Lung Cancer",
     type: "Research paper",
     date: "2010-10-28", dateNote: "",   // dateNote is optional, e.g. "first posted" or "grant date"

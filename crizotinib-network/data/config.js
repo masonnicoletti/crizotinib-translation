@@ -65,6 +65,7 @@ window.NETWORK_CONFIG = {
     }
   },
 
-  // Document selected when the page opens (or use a link ending in #pmid-20979469 or #09).
-  startWith: "pmid-20979469"
+  // Document selected when the page opens; leave empty to open with nothing selected.
+  // A link ending in #pmid-20979469 or #09 still opens that document.
+  startWith: ""
 };

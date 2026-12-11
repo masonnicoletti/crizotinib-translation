@@ -157,7 +157,7 @@ window.NETWORK_DATA = {
    "n": "07",
    "id": "nct-00939770",
    "name": "ADVL0912 trial record",
-   "author": "COG 2009",
+   "author": "Children's Oncology Group 2009",
    "title": "A Phase 1/2 Study of Crizotinib (PF-02341066), an Oral Small Molecule Inhibitor of Anaplastic Lymphoma Kinase (ALK) and C-Met, in Children With Relapsed/Refractory Solid Tumors and Anaplastic Large Cell Lymphoma (NCT00939770 / COG ADVL0912)",
    "type": "Trial registration",
    "date": "2009-09-21",
