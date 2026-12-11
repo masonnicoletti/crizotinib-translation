@@ -6,12 +6,12 @@ name: Deploy crizotinib pages to GitHub Pages
 
 on:
   push:
-    branches: [main]            # change if your default branch has another name
+    branches: [main]
     paths:
       - "crizotinib-network/**"
       - "crizotinib-timeline/**"
       - ".github/workflows/pages.yml"
-  workflow_dispatch:            # adds a "Run workflow" button on the Actions tab
+  workflow_dispatch:
 
 permissions:
   contents: read
