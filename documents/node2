@@ -1,0 +1,241 @@
+{
+  "node_id": "doi-nature05945",
+  "node_type": "document",
+  "document": {
+    "title": "Identification of the transforming EML4–ALK fusion gene in non-small-cell lung cancer",
+    "url": "https://www.nature.com/articles/nature05945",
+    "pmid": null,
+    "doc_type": "Research Paper",
+    "stage": null,
+    "journal_or_institution": "Nature",
+    "dates": {
+      "received": "2007-02-15",
+      "accepted": "2007-05-17",
+      "published": "2007-07-11",
+      "issue_date": "2007-08-02"
+    }
+  },
+  "innovation": {
+    "name": "EML4–ALK fusion gene",
+    "description": null,
+    "aliases": ["EML4-ALK", "EML4–ALK fusion kinase"]
+  },
+  "authors": [
+    { "name": "Manabu Soda", "profile_url": "https://www.nature.com/articles/nature05945#auth-Manabu-Soda-Aff1-Aff2", "institution": null, "citations": null, "connections": [] },
+    { "name": "Young Lim Choi", "profile_url": "https://www.nature.com/articles/nature05945#auth-Young_Lim-Choi-Aff1", "institution": null, "citations": null, "connections": [] },
+    { "name": "Munehiro Enomoto", "profile_url": "https://www.nature.com/articles/nature05945#auth-Munehiro-Enomoto-Aff1-Aff2", "institution": null, "citations": null, "connections": [] },
+    { "name": "Shuji Takada", "profile_url": "https://www.nature.com/articles/nature05945#auth-Shuji-Takada-Aff1", "institution": null, "citations": null, "connections": [] },
+    { "name": "Yoshihiro Yamashita", "profile_url": "https://www.nature.com/articles/nature05945#auth-Yoshihiro-Yamashita-Aff1", "institution": null, "citations": null, "connections": [] },
+    { "name": "Shunpei Ishikawa", "profile_url": "https://www.nature.com/articles/nature05945#auth-Shunpei-Ishikawa-Aff5", "institution": null, "citations": null, "connections": [] },
+    { "name": "Shin-ichiro Fujiwara", "profile_url": "https://www.nature.com/articles/nature05945#auth-Shin_ichiro-Fujiwara-Aff1", "institution": null, "citations": null, "connections": [] },
+    { "name": "Hideki Watanabe", "profile_url": "https://www.nature.com/articles/nature05945#auth-Hideki-Watanabe-Aff1", "institution": null, "citations": null, "connections": [] },
+    { "name": "Kentaro Kurashina", "profile_url": "https://www.nature.com/articles/nature05945#auth-Kentaro-Kurashina-Aff1", "institution": null, "citations": null, "connections": [] },
+    { "name": "Hisashi Hatanaka", "profile_url": "https://www.nature.com/articles/nature05945#auth-Hisashi-Hatanaka-Aff1", "institution": null, "citations": null, "connections": [] },
+    { "name": "Masashi Bando", "profile_url": "https://www.nature.com/articles/nature05945#auth-Masashi-Bando-Aff2", "institution": null, "citations": null, "connections": [] },
+    { "name": "Shoji Ohno", "profile_url": "https://www.nature.com/articles/nature05945#auth-Shoji-Ohno-Aff2", "institution": null, "citations": null, "connections": [] },
+    { "name": "Yuichi Ishikawa", "profile_url": "https://www.nature.com/articles/nature05945#auth-Yuichi-Ishikawa-Aff6", "institution": null, "citations": null, "connections": [] },
+    { "name": "Hiroyuki Aburatani", "profile_url": "https://www.nature.com/articles/nature05945#auth-Hiroyuki-Aburatani-Aff5-Aff7", "institution": null, "citations": null, "connections": [] },
+    { "name": "Toshiro Niki", "profile_url": "https://www.nature.com/articles/nature05945#auth-Toshiro-Niki-Aff3", "institution": null, "citations": null, "connections": [] },
+    { "name": "Yasunori Sohara", "profile_url": "https://www.nature.com/articles/nature05945#auth-Yasunori-Sohara-Aff4", "institution": null, "citations": null, "connections": [] },
+    { "name": "Yukihiko Sugiyama", "profile_url": "https://www.nature.com/articles/nature05945#auth-Yukihiko-Sugiyama-Aff2", "institution": null, "citations": null, "connections": [] },
+    { "name": "Hiroyuki Mano", "profile_url": "https://www.nature.com/articles/nature05945#auth-Hiroyuki-Mano-Aff1-Aff7", "institution": null, "citations": null, "connections": [] }
+  ],
+  "key_players": [
+    {
+      "name": "Jichi Medical University",
+      "sector": "Institution",
+      "role": "Provided ethics approval for the study",
+      "people": [],
+      "evidence": [
+        "This study was approved by the ethics committee of Jichi Medical University"
+      ]
+    },
+    {
+      "name": "Clontech Laboratories, Inc",
+      "sector": "Private industry",
+      "role": "Supplied cDNA synthesis and PCR reagents",
+      "people": [],
+      "evidence": [
+        "First-strand cDNA was synthesized from the RNA using PowerScript reverse transcriptase, the SMART IIA oligonucleotide and CDS primer IIA (all from Clontech)",
+        "The resulting cDNAs were then amplified by PCR with 5′-PCR primer IIA (Clontech) and PrimeSTAR HS DNA polymerase (Takara Bio) for 17 cycles of 98 °C for 10 s and 68 °C for 6 min."
+      ]
+    },
+    {
+      "name": "Takara Bio",
+      "sector": "Private industry",
+      "role": "Supplied DNA polymerase",
+      "people": [],
+      "evidence": [
+        "The resulting cDNAs were then amplified by PCR with 5′-PCR primer IIA (Clontech) and PrimeSTAR HS DNA polymerase (Takara Bio) for 17 cycles of 98 °C for 10 s and 68 °C for 6 min."
+      ]
+    },
+    {
+      "name": "Invitrogen",
+      "sector": "Private industry",
+      "role": "Supplied BstXI adaptor",
+      "people": [],
+      "evidence": [
+        "The PCR products were ligated to a BstXI adaptor (Invitrogen)"
+      ]
+    },
+    {
+      "name": "T. Kitamura",
+      "sector": "Individual",
+      "role": "Provided the pMXS retroviral plasmid",
+      "people": ["T. Kitamura"],
+      "evidence": [
+        "The PCR products were ligated to a BstXI adaptor (Invitrogen) and then incorporated into the pMXS retroviral plasmid26 (provided by T. Kitamura)."
+      ]
+    },
+    {
+      "name": "Novagen",
+      "sector": "Private industry",
+      "role": "Supplied the pT7Blue-2 plasmid",
+      "people": [],
+      "evidence": [
+        "Amplified products were then ligated to the plasmid pT7Blue-2 (Novagen) and subjected to nucleotide sequencing."
+      ]
+    },
+    {
+      "name": "S. Morris",
+      "sector": "Individual",
+      "role": "Provided wild-type ALK cDNA",
+      "people": ["S. Morris"],
+      "evidence": [
+        "The coding regions of wild-type ALK cDNA (provided by S. Morris)"
+      ]
+    },
+    {
+      "name": "Eastman Kodak",
+      "sector": "Private industry",
+      "role": "Supplied Flag epitope tag and antibodies to Flag",
+      "people": [],
+      "evidence": [
+        "wild-type EML4 cDNA (obtained by RT–PCR) or EML4–ALK cDNA were fused to that for the Flag epitope tag (Eastman Kodak) and inserted into the pMXS plasmid.",
+        "For analysis of dimerization of EML4–ALK, expression vectors for Flag- or Myc-epitope-tagged EML4–ALK or its mutants were introduced into HEK 293 cells, and cell lysates were subsequently subjected to immunoprecipitation with antibodies to Flag (Eastman Kodak)"
+      ]
+    },
+    {
+      "name": "Stratagene",
+      "sector": "Private industry",
+      "role": "Supplied mutagenesis kits",
+      "people": [],
+      "evidence": [
+        "Replacement of the codon for Lys 589 of EML4–ALK with that for Met was performed using a Quickchange Site-Directed Mutagenesis kit (Stratagene).",
+        "Internal deletion mutants of EML4–ALK cDNA were constructed using an ExSite Mutagenesis kit (Stratagene)"
+      ]
+    },
+    {
+      "name": "T. Yamamoto",
+      "sector": "Individual",
+      "role": "Provided the Flag-tagged NPM–ALK expression vector",
+      "people": ["T. Yamamoto"],
+      "evidence": [
+        "An expression vector for Flag-tagged NPM–ALK was provided by T. Yamamoto"
+      ]
+    },
+    {
+      "name": "American Type Culture Collection",
+      "sector": "Nonprofit",
+      "role": "Supplied 3T3 cells",
+      "people": [],
+      "evidence": [
+        "The various expression plasmids were introduced into 3T3 cells (American Type Culture Collection) by transfection according to the calcium phosphate method, and the cells were then either cultured for 21 d or injected subcutaneously into nude mice."
+      ]
+    },
+    {
+      "name": "Roche Diagnostics",
+      "sector": "Private industry",
+      "role": "Supplied antibodies to Myc",
+      "people": [],
+      "evidence": [
+        "For analysis of dimerization of EML4–ALK, expression vectors for Flag- or Myc-epitope-tagged EML4–ALK or its mutants were introduced into HEK 293 cells, and cell lysates were subsequently subjected to immunoprecipitation with antibodies to Flag (Eastman Kodak) or to Myc (Roche Diagnostics)."
+      ]
+    },
+    {
+      "name": "Operon Biotechnologies Japan",
+      "sector": "Private industry",
+      "role": "Supplied the synthetic YFF peptide",
+      "people": [],
+      "evidence": [
+        "An in vitro kinase assay was performed for 30 min as described previously18 with the synthetic YFF peptide (Operon Biotechnologies Japan)."
+      ]
+    },
+    {
+      "name": "Miltenyi Biotec",
+      "sector": "Private industry",
+      "role": "Supplied cell separation column and anti-CD8 magnetic beads",
+      "people": [],
+      "evidence": [
+        "BA/F3 cells were infected with recombinant retroviruses generated from each plasmid, and the resulting CD8-positive cells were purified using a miniMACS cell separation column and magnetic beads conjugated with antibodies to CD8 (both from Miltenyi Biotec)."
+      ]
+    },
+    {
+      "name": "EMD Biosciences",
+      "sector": "Private industry",
+      "role": "Supplied WHI-P154",
+      "people": [],
+      "evidence": [
+        "CD8+ cells were then incubated with various concentrations of WHI-P154 (EMD Biosciences)."
+      ]
+    },
+    {
+      "name": "Cell Signaling Technology",
+      "sector": "Private industry",
+      "role": "Supplied phospho-ALK antibodies",
+      "people": [],
+      "evidence": [
+        "Immunoblot analysis of BA/F3 cell lysates was performed with antibodies specific for the Tyr 1604-phosphorylated form of ALK (Cell Signaling Technology)."
+      ]
+    }
+  ],
+  "biology": {
+    "statements": [
+      "The EML4–ALK fusion transcript was detected in 6.7% (5 out of 75) of NSCLC patients examined; these individuals were distinct from those harbouring mutations in the epidermal growth factor receptor gene.",
+      "Animal: A consecutive panel of NSCLC specimens (n = 33) obtained in one hospital was examined for the presence of EML4–ALK messenger RNA, wild-type ALK mRNA and mutations within the EGFR and v-Ki-ras2 Kirsten rat sarcoma viral oncogene homologue (KRAS) genes.",
+      "However, none of these 261 specimens yielded the EML4–ALK cDNA (data not shown), indicating that EML4–ALK has a high level of specificity to NSCLC."
+    ],
+    "indications": ["NSCLC"],
+    "study_models": []
+  },
+  "statistics": [],
+  "logistics": {
+    "monetization": [],
+    "funding": []
+  },
+  "references": {
+    "count": 27,
+    "adjacent_studies": {
+      "text": null,
+      "examples": []
+    }
+  },
+  "variables": {
+    "ethics": [],
+    "population": [
+      "Population: Given that the association of EGFR mutations with lung cancer is most prominent in Asian populations"
+    ],
+    "geography": [],
+    "side_effects": [],
+    "ses_barriers": [],
+    "data_availability": []
+  },
+  "negative_indicators": {
+    "side_effects": [],
+    "uncertainty": []
+  },
+  "promise_level": [
+    "Early diagnosis of NSCLC (of the EML4–ALK+ subtype) by RT–PCR may thus be realistic, as is clinical detection of Mycobacterium tuberculosis in sputum by PCR21. It is also possible that EML4–ALK mRNA would be detected by RT–PCR using pleural effusion, bronchoalveolar lavage, lung biopsy or peripheral blood specimens of patients with lung cancer.",
+    "Our data obtained with WHI-P154 suggest that inhibition of the tyrosine kinase activity of EML4–ALK may induce cell death in tumours expressing this fusion protein.",
+    "Given the lack of apparent phenotypes in Alk knockout mice25, suppression of EML4–ALK function with ALK inhibitors might be expected to be free of severe side effects in NSCLC patients."
+  ],
+  "future_direction": [
+    "Our data demonstrate that a subset of NSCLC patients may express a transforming fusion kinase that is a promising candidate for a therapeutic target as well as for a diagnostic molecular marker in NSCLC.",
+    "it will be important to examine the association of EML4–ALK with lung cancer in other ethnic groups."
+  ],
+  "paper_distribution": {
+    "target_biology": null,
+    "results": null,
+    "discussion": null
+  }
+}
