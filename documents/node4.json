@@ -1,0 +1,163 @@
+{
+  "node_id": "fda-nda202570-summary-review",
+  "node_type": "document",
+  "document": {
+    "title": "FDA Approval of Xalkori - Summary Review",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2011/202570Orig1s000SumR.pdf",
+    "pmid": null,
+    "nct_id": null,
+    "application_id": "NDA 202570",
+    "doc_type": "Regulatory, FDA Approval",
+    "stage": "Summary Review",
+    "journal_or_institution": "US Food and Drug Administration",
+    "dates": {
+      "submitted": "2011-03-30",
+      "released": "2011-08-26"
+    }
+  },
+  "innovation": {
+    "name": "crizotinib",
+    "name_type": "Established name",
+    "proprietary_name": "XALKORI",
+    "description": null,
+    "aliases": ["PF-02341066", "PF-2341066", "Xalkori"]
+  },
+  "authors": [
+    {
+      "name": "Robert L. Justice, M.D., M.S.",
+      "title": null,
+      "profile_url": null,
+      "institution": null,
+      "citations": null,
+      "industry_connections": []
+    }
+  ],
+  "key_players": [
+    {
+      "name": "Pfizer Inc",
+      "sector": "Private Industry",
+      "role": "Applicant",
+      "people": [],
+      "evidence": [
+        "Applicant Name"
+      ]
+    },
+    {
+      "name": "US Food and Drug Administration",
+      "sector": "Government",
+      "role": "Regulatory reviewer and approving authority",
+      "people": [],
+      "evidence": []
+    }
+  ],
+  "biology": {
+    "statements": [
+      "treatment of patients with anaplastic lymphoma kinase-positive (ALKpositive) advanced non-small cell lung cancer (NSCLC)."
+    ],
+    "indications": ["ALK-positive advanced NSCLC"],
+    "study_models": ["Single-arm clinical trials"]
+  },
+  "statistics": [
+    {
+      "text": "Based on investigator assessments, there was 1 complete and 67 partial responses for an ORR of 50% (95% CI: 42%, 59%). Seventy-nine percent of objective tumor responses were achieved during the first 8 weeks of treatment. The median response duration was 41.9 weeks.",
+      "trial": null,
+      "values": [
+        { "measure": "Complete responses", "comparator": "=", "value": 1, "unit": "patients", "context": "investigator assessment" },
+        { "measure": "Partial responses", "comparator": "=", "value": 67, "unit": "patients", "context": "investigator assessment" },
+        { "measure": "Objective response rate (ORR)", "comparator": "=", "value": 50, "unit": "%", "ci_lower": 42, "ci_upper": 59, "ci_level": "95%", "context": "investigator assessment" },
+        { "measure": "Objective tumor responses achieved during first 8 weeks", "comparator": "=", "value": 79, "unit": "%", "context": null },
+        { "measure": "Median response duration", "comparator": "=", "value": 41.9, "unit": "weeks", "context": null }
+      ]
+    },
+    {
+      "text": "Based on investigator assessments, there were 2 complete and 69 partial responses for an ORR of 61% (95% CI: 52%, 70%). Fifty-five percent of objective tumor responses were achieved during the first 8 weeks of treatment. The median response duration was 48.1 weeks.",
+      "trial": null,
+      "values": [
+        { "measure": "Complete responses", "comparator": "=", "value": 2, "unit": "patients", "context": "investigator assessment" },
+        { "measure": "Partial responses", "comparator": "=", "value": 69, "unit": "patients", "context": "investigator assessment" },
+        { "measure": "Objective response rate (ORR)", "comparator": "=", "value": 61, "unit": "%", "ci_lower": 52, "ci_upper": 70, "ci_level": "95%", "context": "investigator assessment" },
+        { "measure": "Objective tumor responses achieved during first 8 weeks", "comparator": "=", "value": 55, "unit": "%", "context": null },
+        { "measure": "Median response duration", "comparator": "=", "value": 48.1, "unit": "weeks", "context": null }
+      ]
+    }
+  ],
+  "logistics": {
+    "monetization": [],
+    "funding": [],
+    "submission_requirements": [],
+    "protocol_sections": [
+      {
+        "section": "Recommendation for Postmarketing Risk Evaluation and Mitigation Strategies",
+        "text": null
+      }
+    ]
+  },
+  "references": {
+    "count": null,
+    "adjacent_studies": {
+      "text": null,
+      "examples": []
+    }
+  },
+  "variables": {
+    "ethics": [],
+    "population": [],
+    "geography": [],
+    "side_effects": [],
+    "ses_barriers": [],
+    "data_availability": [
+      "Availability: The following summary of the available data on the activity of crizotinib in patients with locally advanced or metastatic NSCLC that is ALK-negative is from the CDTL Review."
+    ]
+  },
+  "negative_indicators": {
+    "side_effects": [
+      {
+        "text": "Neuropathy as defined in Table 3 and attributed to study drug by the investigator was reported in 34 (13%) patients. While most events were Grade 1, Grade 2 motor neuropathy and Grade 3 peripheral neuropathy were reported in 1 patient each. Dizziness and dysgeusia were also very commonly reported in these studies, but were all Grade 1 or 2 in severity.",
+        "values": [
+          { "measure": "Neuropathy, attributed to study drug", "comparator": "=", "value": 34, "unit": "patients", "percent": 13, "context": "investigator-attributed; Table 3 definition" },
+          { "measure": "Grade 2 motor neuropathy", "comparator": "=", "value": 1, "unit": "patients", "percent": null, "context": null },
+          { "measure": "Grade 3 peripheral neuropathy", "comparator": "=", "value": 1, "unit": "patients", "percent": null, "context": null }
+        ]
+      },
+      {
+        "text": "Bradycardia has been reported in 12 (5%) patients treated with XALKORI. All of these cases were Grade 1 or 2 in severity.",
+        "values": [
+          { "measure": "Bradycardia", "comparator": "=", "value": 12, "unit": "patients", "percent": 5, "context": "all Grade 1 or 2" }
+        ]
+      },
+      {
+        "text": "Complex renal cysts have been reported in 2 (1%) patients treated with XALKORI. There were no reports of abnormal urinalyses or renal impairment in these cases.",
+        "values": [
+          { "measure": "Complex renal cysts", "comparator": "=", "value": 2, "unit": "patients", "percent": 1, "context": null }
+        ]
+      },
+      {
+        "text": "Grade 3 or 4 neutropenia, thrombocytopenia, and lymphopenia were seen in 5.2%, 0.4%, and 11.4% of patients, respectively.",
+        "values": [
+          { "measure": "Grade 3 or 4 neutropenia", "comparator": "=", "value": 5.2, "unit": "%", "percent": 5.2, "context": null },
+          { "measure": "Grade 3 or 4 thrombocytopenia", "comparator": "=", "value": 0.4, "unit": "%", "percent": 0.4, "context": null },
+          { "measure": "Grade 3 or 4 lymphopenia", "comparator": "=", "value": 11.4, "unit": "%", "percent": 11.4, "context": null }
+        ]
+      },
+      {
+        "text": "Three reported adverse reactions warrant inclusion in the Warnings and Precautions section. Crizotinib has been associated with severe, life-threatening, or fatal treatment-related pneumonitis in clinical trials with a frequency of 4 in 255 (1.6%) patients across Studies A and B.",
+        "values": [
+          { "measure": "Treatment-related pneumonitis (severe, life-threatening, or fatal)", "comparator": "=", "value": 4, "unit": "patients", "denominator": 255, "percent": 1.6, "context": "across Studies A and B" }
+        ]
+      }
+    ],
+    "uncertainty": [],
+    "risk_benefit_assessment": [
+      "The major safety concerns are vision disorders and severe, life-threatening, or fatal treatment-related pneumonitis which occurred in 1.6% of patients."
+    ]
+  },
+  "promise_level": [
+    "Because of the high objective response rates in two single-arm trials in patients with ALK-positive NSCLC, the application was given a priority review."
+  ],
+  "future_direction": [],
+  "paper_distribution": {
+    "target_biology": null,
+    "results": null,
+    "discussion": null
+  }
+}
