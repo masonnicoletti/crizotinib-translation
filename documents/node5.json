@@ -1,0 +1,122 @@
+{
+  "node_id": "fda-nda202570-approval-letter",
+  "node_type": "document",
+  "document": {
+    "title": "FDA Approval of Xalkori - Approval Letter",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2011/202570Orig1s000Approv.pdf",
+    "pmid": null,
+    "nct_id": null,
+    "application_id": "NDA 202570",
+    "doc_type": "Regulatory, FDA Approval",
+    "stage": "Approval Letter",
+    "journal_or_institution": "US Food and Drug Administration",
+    "dates": {
+      "submitted": "2011-03-30",
+      "approved": "2011-08-26"
+    }
+  },
+  "innovation": {
+    "name": "crizotinib",
+    "name_type": "Generic name",
+    "proprietary_name": "XALKORI",
+    "description": "Kinase inhibitor",
+    "aliases": ["PF-02341066", "PF-2341066", "Xalkori"]
+  },
+  "authors": [
+    {
+      "name": "Richard Pazdur, M.D.",
+      "title": "Director, Office of Oncology Drug Products",
+      "profile_url": null,
+      "institution": "Center for Drug Evaluation and Research, US Food and Drug Administration",
+      "citations": null,
+      "connections": []
+    }
+  ],
+  "key_players": [
+    {
+      "name": "Pfizer Inc",
+      "sector": "Private Industry",
+      "role": "Sponsor",
+      "people": [],
+      "evidence": []
+    },
+    {
+      "name": "US Food and Drug Administration",
+      "sector": "Government",
+      "role": "Approving authority; issued the approval letter and postmarketing requirements",
+      "people": ["Richard Pazdur, M.D."],
+      "evidence": []
+    }
+  ],
+  "biology": {
+    "statements": [
+      "XALKORI is a kinase inhibitor indicated for the treatment of patients with locally advanced or metastatic non-small cell lung cancer (NSCLC) that is anaplastic lymphoma kinase (ALK)-positive as detected by an FDA-approved test."
+    ],
+    "indications": ["Locally advanced or metastatic ALK-positive NSCLC"],
+    "study_models": []
+  },
+  "statistics": [],
+  "logistics": {
+    "monetization": [],
+    "funding": [],
+    "submission_requirements": [
+      "Submit all final reports to your NDA.",
+      "Submit nonclinical and chemistry, manufacturing, and controls protocols and all final reports to this NDA.",
+      "Immediately submit all promotional materials (both promotional labeling and advertisements) to be used within the first 120 days after approval"
+    ],
+    "protocol_sections": []
+  },
+  "references": {
+    "count": null,
+    "adjacent_studies": {
+      "text": null,
+      "examples": []
+    }
+  },
+  "variables": {
+    "ethics": [],
+    "population": [],
+    "geography": [],
+    "side_effects": [],
+    "ses_barriers": [],
+    "data_availability": [
+      "Accelerated Approval: Products approved under the accelerated approval regulations, 21 CFR 314.510, require further adequate and well-controlled studies/clinical trials to verify and describe clinical benefit."
+    ]
+  },
+  "negative_indicators": {
+    "side_effects": [],
+    "uncertainty": [
+      {
+        "text": "There are no data available demonstrating improvement in patient reported outcomes or survival with XALKORI.",
+        "values": []
+      },
+      {
+        "text": "…a known serious risk of visual disorders with XALKORI (crizotinib) Capsules, 200 mg and 250 mg, and to assess signals of a serious risk of QT prolongation, drug-drug interactions with CYP3A inhibitors and inducers and gastric pH elevating drugs, and increased concentrations of XALKORI (crizotinib) Capsules, 200 mg and 250 mg in patients with hepatic impairment or severe renal impairment.",
+        "values": []
+      },
+      {
+        "text": "We have not completed validation of the regulatory methods.",
+        "values": []
+      }
+    ],
+    "risk_benefit_assessment": []
+  },
+  "promise_level": [],
+  "future_direction": [
+    "If postmarketing trials fail to verify that clinical benefit is conferred by XALKORI (crizotinib) Capsules, 200 mg and 250 mg, or are not conducted with due diligence, we may, following a hearing in accordance with 21 CFR 314.530(b), withdraw or modify approval.",
+    "Finally, we have determined that only a clinical trial (rather than a nonclinical or observational study) will be sufficient to assess a known serious risk…",
+    "Clinical trial (existing trial or new clinical trial) in which at least 30 patients are studied.",
+    "Complete the ECG sub-study in trial A8081007 and submit the final report, along with a thorough review of cardiac safety data to address any potential impact of crizotinib on QTc interval prolongation in patients.",
+    "Conduct a multiple dose trial in patients to determine how to adjust the crizotinib dose when it is coadministered with a strong CYP3A inhibitor (e.g., ketoconazole).",
+    "Conduct a multiple dose trial in patients to determine how to adjust the crizotinib dose when it is coadministered with a strong CYP3A inducer (e.g., rifampin).",
+    "Conduct a multiple dose trial to determine the appropriate crizotinib dose in patients with various degrees of hepatic impairment.",
+    "Conduct a trial in humans to determine the appropriate crizotinib dose in patients with severe renal impairment.",
+    "Conduct a trial in humans to determine how to dose crizotinib with regard to gastric pH elevating agents (i.e., a proton-pump inhibitor, an H2-receptor antagonist, and an antacid).",
+    "Immediately submit all promotional materials (both promotional labeling and advertisements) to be used within the first 120 days after approval"
+  ],
+  "paper_distribution": {
+    "target_biology": null,
+    "results": null,
+    "discussion": null
+  }
+}
